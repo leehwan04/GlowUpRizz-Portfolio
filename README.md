@@ -1,2 +1,15 @@
-# GlowUpRizz-Portfolio
-GlowUpRizz Website Redesign — A concept project by Neptus Lab.
+# GlowUpRizz — Website Redesign
+
+넵터스랩의 자체 기획 웹사이트 리디자인 포트폴리오입니다. 기업과의 공식 계약 또는 협업을 의미하지 않는 비공식 콘셉트 프로젝트입니다.
+
+## 프로젝트 구성
+- 기업 소개, 크리에이터 및 브랜드 서비스, 인사이트, 채용, 문의
+- 반응형 UI, 통합 검색, 콘텐츠 필터, 스크롤 모션 및 접근성 고려
+- React, TypeScript, Vite, CSS
+- 공개 채용 정보 기반의 정적 스냅샷 (실시간 API 연동 아님)
+
+## 실행
+Node.js 22.12 이상에서 `npm install`, `npm run dev`, `npm run build`를 사용합니다.
+
+## 출처 및 권리
+기업 정보와 공개 사례는 [글로우업리즈 공식 홈페이지](https://www.glowuprizz.com/) 및 공개 채용 자료를 기반으로 구성했습니다. 채용 정보는 최신 상태를 보장하지 않습니다. 기업명, 로고, 이미지 및 기타 제3자 자산의 권리는 각 권리자에게 있으며, 이 저장소의 공개가 해당 자산의 재사용 허락을 의미하지 않습니다. 외부 자산의 공개 사용 허락은 별도로 확인되지 않았습니다.

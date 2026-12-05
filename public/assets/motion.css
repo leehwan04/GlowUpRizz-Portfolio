@@ -1,0 +1,10 @@
+/* V5.8 scroll motion: retain original layouts, typography and accessible metrics. */
+.e-proof strong.motion-metric{display:inline-grid;position:relative;align-items:start;justify-items:start;min-width:0;font-variant-numeric:tabular-nums}
+.e-proof strong.motion-metric>span:not(.rizz-sr-only){grid-area:1/1;font:inherit;letter-spacing:inherit;line-height:inherit}
+.motion-metric-reserve{visibility:hidden;pointer-events:none}
+.motion-metric-value{white-space:nowrap}
+.mag-feature-media .e-photo,.mag-story .e-photo,.e-editorial-split .e-photo,.e-space .e-photo,.rizz-card-media,.career-art{overflow:hidden}
+@media (prefers-reduced-motion: reduce){
+ .mag-slide-image .e-photo img,.mag-slide-copy{animation:none!important}
+ .mag-feature-media .e-photo img,.mag-story .e-photo img,.e-editorial-split .e-photo img,.e-space .e-photo img,.rizz-card-media img,.career-orbit{translate:none!important;scale:none!important}
+}
